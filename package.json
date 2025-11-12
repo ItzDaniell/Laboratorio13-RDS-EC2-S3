@@ -1,0 +1,32 @@
+{
+  "name": "app-node-mysql",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node ./bin/www",
+    "dev": "nodemon ./bin/www",
+    "tw:build": "tailwindcss -i ./public/stylesheets/style.css -o ./public/stylesheets/output.css -c tailwind.config.js -m",
+    "tw:watch": "tailwindcss -i ./public/stylesheets/style.css -o ./public/stylesheets/output.css -c tailwind.config.js --watch"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.928.0",
+    "cookie-parser": "~1.4.4",
+    "debug": "~2.6.9",
+    "dotenv": "^17.2.3",
+    "ejs": "^3.1.10",
+    "express": "~4.16.1",
+    "http-errors": "~1.6.3",
+    "jade": "~1.11.0",
+    "morgan": "~1.9.1",
+    "multer": "^2.0.2",
+    "mysql2": "^3.15.3",
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.7"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18"
+  }
+}
